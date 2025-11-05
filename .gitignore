@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual envs
+env/
+venv/
+
+# Model artifacts
+models/*.joblib
+
+# Jupyter
+.ipynb_checkpoints/

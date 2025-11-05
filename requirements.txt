@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+joblib
+nltk
+requests
+tabulate
+pytest
+fastapi
+uvicorn[standard]
+flake8
+streamlit
